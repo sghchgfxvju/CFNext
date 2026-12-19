@@ -13,3 +13,4 @@ id = "d41c0649282a4291ac7f04c855a99f6a"
 [[routes]]
 pattern = "cf.byzcf.cc.cd"
 custom_domain = true
+# deploy cfnext-worker
